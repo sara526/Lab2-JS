@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles/bootstrap.min.css">
+  <link rel="stylesheet" href="./styles/style.css">
+  <title>News- API</title>
+</head>
+<body>
+  <header class="py-3 shadow-sm sticky-top shadow-sm">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <h1 class="m-0">📰 News</h1>
+      </div>
+      
+      <div class="search-container">
+        <input type="search" id="search-input" class="form-control border border-2 border-dark" placeholder="search news, topics and more">
+        <button id="search-btn">Search</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!-- News Ticker -->
+<div class="bg-dark text-white py-2">
+  <div class="container">
+    <div class="d-flex align-items-center">
+      <strong class="me-3">Latest News:</strong>
+      <div class="news-ticker">
+        <p>
+          Breaking: Market hits record high — Tech companies surge 🚀 | 
+          Sports: Local team wins championship 🏆 | 
+          Health: New vaccine update released 💉
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  <script src="./script/bootstrap.bundle.min.js"></script>
+  <script src="./script/main.js"></script>
+</body>
+</html>
